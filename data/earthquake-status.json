@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "fetched_at": "2026-11-28T21:58:23+09:00",
+  "fetched_at": "2026-11-29T05:49:39+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/11/28 21:28:00",
-    "area": "和歌山県北部",
-    "magnitude": 2.3,
-    "depth": 10,
+    "time": "2026/11/28 22:15:00",
+    "area": "カムチャツカ半島付近",
+    "magnitude": 6.8,
+    "depth": 180,
     "maxScale": 10,
     "intensityLabel": "1",
     "domesticTsunami": "None"
