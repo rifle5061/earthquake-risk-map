@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "fetched_at": "2026-11-29T05:49:39+09:00",
+  "fetched_at": "2026-11-29T10:51:56+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/11/28 22:15:00",
-    "area": "カムチャツカ半島付近",
-    "magnitude": 6.8,
-    "depth": 180,
+    "time": "2026/11/29 08:14:00",
+    "area": "茨城県沖",
+    "magnitude": 3.4,
+    "depth": 50,
     "maxScale": 10,
     "intensityLabel": "1",
     "domesticTsunami": "None"
