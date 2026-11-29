@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "fetched_at": "2026-11-29T18:51:13+09:00",
+  "fetched_at": "2026-11-30T03:30:45+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/11/29 18:10:00",
-    "area": "紀伊水道",
-    "magnitude": 3.4,
-    "depth": 50,
-    "maxScale": 20,
-    "intensityLabel": "2",
+    "time": "2026/11/29 21:50:00",
+    "area": "天草灘",
+    "magnitude": 3.8,
+    "depth": 10,
+    "maxScale": 30,
+    "intensityLabel": "3",
     "domesticTsunami": "None"
   },
   "check": "このファイルは確認用です。フルデータは data/latest-earthquakes.json を確認してください。"
