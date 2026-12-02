@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-01T20:28:28+09:00",
+  "fetched_at": "2026-12-02T18:19:47+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/01 08:52:00",
-    "area": "五島列島近海",
-    "magnitude": 2.1,
-    "depth": 10,
+    "time": "2026/12/02 03:06:00",
+    "area": "青森県東方沖",
+    "magnitude": 3.5,
+    "depth": 50,
     "maxScale": 10,
     "intensityLabel": "1",
     "domesticTsunami": "None"
