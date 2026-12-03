@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-02T18:19:47+09:00",
+  "fetched_at": "2026-12-03T20:53:54+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/02 03:06:00",
-    "area": "青森県東方沖",
-    "magnitude": 3.5,
-    "depth": 50,
+    "time": "2026/12/03 18:59:00",
+    "area": "熊本県天草・芦北地方",
+    "magnitude": 2.5,
+    "depth": 0,
     "maxScale": 10,
     "intensityLabel": "1",
     "domesticTsunami": "None"
