@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:02:14+09:00",
+  "updated_at": "2026-12-08T15:49:43+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -46,21 +46,6 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "熊本県で最大震度3の地震 熊本県・芦北町 - TBS NEWS DIG",
-      "source": "TBS NEWS DIG",
-      "time": "2026-12-01T06:05:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zclFHa0dvcENXaTRpWmZJSHZYMWhFZmZUZlhGNG1ubzloRnVLcXNyd0FjUXNlUHlSdzlSVGdLLV91VmVhc2xBTk02R1hiR3hTOV82ajNpdw?oc=5",
-      "type": "news",
-      "area": "九州内陸・周辺",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 32.3,
-      "lon": 130.9,
-      "zoom": 7,
-      "zoomable": true,
-      "matchedArea": "九州内陸・周辺",
-      "zoomSource": "dictionary"
-    },
-    {
       "title": "【地震】愛知県内で震度1 伊勢湾を震源とする最大震度1の地震が発生 津波の心配なし - 名古屋テレビ【メ～テレ】",
       "source": "名古屋テレビ【メ～テレ】",
       "time": "2026-12-03T00:06:00+09:00",
@@ -74,6 +59,20 @@
       "zoomable": true,
       "matchedArea": "太平洋側・南海トラフ想定域",
       "zoomSource": "dictionary"
+    },
+    {
+      "title": "震度2 長野県南部 2026年12月06日14:40ごろ 地震詳細 - TBS NEWS DIG",
+      "source": "TBS NEWS DIG",
+      "time": "2026-12-06T14:50:03+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc044T3RUeHlTbXM4amNZTlBXMTNBS3lfV2J3V0l6aVF4SElKR1NBRTJzRWtxX3hiVTBFWXMtbzFIQU5UTEV3aFA5aWRfcjV5bkVTMTFJQ2RxYmdaVldabnlQbzh6TXBtNU4tSzFmWW9hTFhyZ2tmTlNBVDh3RjlJMVN3?oc=5",
+      "type": "news",
+      "area": "",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
     },
     {
       "title": "【地震情報】熊本で震度4 津波の心配なし - NHKニュース",
@@ -90,10 +89,10 @@
       "zoomSource": "none"
     },
     {
-      "title": "「首都圏直下地震」への警戒が必要だ 求められる観測研究の強化 一筆多論 論説委員・長内洋介 - 産経ニュース",
-      "source": "産経ニュース",
-      "time": "2026-12-01T15:00:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53U25icmRlNkI2Vy10VG9Yb3cwTE05MUJHaU1HLVJSM01UZFRwQnE2dXB4OVhGeDBsVDNtcms2ZGY1VWM4Y0JaRWxNbWtKUEpWbE1pR2Q3M3Fud0ViNjZNQVBkYlZWTWhvZVQ5VUYwOXJlOGNodVE?oc=5",
+      "title": "「多文化防災」の視点から学ぶ - 東日新聞",
+      "source": "東日新聞",
+      "time": "2026-12-08T00:04:52+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LdkxReVc4V29rWEZiXzdXQWVpYU55Q0NUYTdBdjdqMGhiZUlaWW9NMi1qOFZkNHVHM010c1pDTHdvNk1CNWJFWTZrM0FobHNienpLTjNtMlhpQS11R2c?oc=5",
       "type": "news",
       "area": "",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
@@ -104,18 +103,18 @@
       "zoomSource": "none"
     },
     {
-      "title": "能登半島地震からまもなく3年～珠洲市・宮口智美さんにきく - 文化放送",
-      "source": "文化放送",
-      "time": "2026-12-08T01:23:53+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Nc2d3VjI4MlMzNW5fRnk4Wk8za3EwOWloQXJZbnRIdkIwWlprN2Y5ZDZ5Vmd2VXc2SHBPNy13Q3NqUzlKTm1lVk1oRVYxU3RUZ2p0dGtn?oc=5",
+      "title": "2026年も地震多発 11月までに震度5弱以上は計23回 愛知東部の地震で静岡県内エレベーター1400基停止 専門家が注視する富士川河口の活断層 南海トラフ地震“連動”で巨大地震リスクも - FNNプライムオンライン",
+      "source": "FNNプライムオンライン",
+      "time": "2026-12-02T12:10:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1scjdxQjhhTkliRERiaFE3QzZVX1N2c1ZjSkxLUi1mNGVVNm1yVl95RElZN1FSVWwxYUVYc3UyMWg5YW1rZW45UGlPU21JUQ?oc=5",
       "type": "news",
-      "area": "能登半島周辺",
+      "area": "南海トラフ",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 37.35,
-      "lon": 136.9,
-      "zoom": 8,
+      "lat": 32.8,
+      "lon": 136.2,
+      "zoom": 6,
       "zoomable": true,
-      "matchedArea": "能登半島周辺",
+      "matchedArea": "南海トラフ",
       "zoomSource": "dictionary"
     }
   ]
