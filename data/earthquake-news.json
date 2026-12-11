@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:48:10+09:00",
+  "updated_at": "2026-12-11T10:05:00+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -62,20 +62,6 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "「多文化防災」の視点から学ぶ - 東日新聞",
-      "source": "東日新聞",
-      "time": "2026-12-08T00:04:52+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LdkxReVc4V29rWEZiXzdXQWVpYU55Q0NUYTdBdjdqMGhiZUlaWW9NMi1qOFZkNHVHM010c1pDTHdvNk1CNWJFWTZrM0FobHNienpLTjNtMlhpQS11R2c?oc=5",
-      "type": "news",
-      "area": "",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": null,
-      "lon": null,
-      "zoom": 6,
-      "zoomable": false,
-      "zoomSource": "none"
-    },
-    {
       "title": "能登半島地震からまもなく3年～珠洲市・宮口智美さんにきく - 文化放送",
       "source": "文化放送",
       "time": "2026-12-06T12:13:25+09:00",
@@ -91,18 +77,18 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "和歌山市で土砂崩れ、3世帯6人にレベル4の避難指示 [和歌山県] - 朝日新聞",
-      "source": "朝日新聞",
-      "time": "2026-12-09T06:00:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1udGJvcHpqRXdhczBQd2xra0xoSnY1UzVtQTF0Q1Q3S2pCZUEtNThlMDRvNGdzNEFJZGxZeDFpN0hpVnlSR1dZcU9TeVNEWjN1Sm11WnQybUUzSlEwUDJrRmg3X2RXRXc?oc=5",
+      "title": "相模原市総合防災訓練（兼）第47回九都県市合同防災訓練 - 神奈川県",
+      "source": "神奈川県",
+      "time": "2026-12-10T16:33:41+09:00",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xamo4UmQxN0ZFWHljM3RfdWRDWDRHcXM0elpvNWRKRFZGRExiQWo5TUpoSTMxWWo3bDZJTEc2LUdVQjdveGFhYkw4aWhfbUxyR0lPUElpalBpYWVwS2N5VjRhaFNMZEQ2MW82bkpwOA?oc=5",
       "type": "news",
-      "area": "太平洋側・南海トラフ想定域",
+      "area": "首都圏周辺",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 33.2,
-      "lon": 134.5,
-      "zoom": 6,
+      "lat": 35.55,
+      "lon": 139.8,
+      "zoom": 8,
       "zoomable": true,
-      "matchedArea": "太平洋側・南海トラフ想定域",
+      "matchedArea": "首都圏周辺",
       "zoomSource": "dictionary"
     },
     {
@@ -110,6 +96,20 @@
       "source": "つながるさがし",
       "time": "2026-12-08T20:50:00+09:00",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12dmxBY3ZYTlRmcmZvRXUxVXpsSG5pcnM0WG0xNzVGSy0zN21JbG9FeUk1aWRHTGxESTk5VmR1WEVwUkFKZzZlMTlqTUVCbTBiMmZhV3BFaWk0Z0p2c0xWUTd3?oc=5",
+      "type": "news",
+      "area": "",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
+    },
+    {
+      "title": "《野球部》1/17(日)に東伏見・安部球場で防災訓練イベント＆ティーボール体験会を実施 - 早稲田大学",
+      "source": "早稲田大学",
+      "time": "2026-12-10T16:13:58+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5bWktd1Rla0p2cXBGYzdlVWJXc1pPcHlpeGZlQW5PUUgydjU5dk1NbllLYWV0T1RFUFMyZ3BmTWZJQlFPdjZ3VHM5V0VLbzVKcUhvU1BEb2ZoVlEwdmlfLXFaTDNrTHo4?oc=5",
       "type": "news",
       "area": "",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
