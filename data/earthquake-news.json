@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:34:56+09:00",
+  "updated_at": "2026-12-13T09:52:22+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -17,6 +17,35 @@
       "zoomSource": "none"
     },
     {
+      "title": "2026年も地震多発 専門家が注視する活断層 「陸の活断層」と「海のプレート」が連動して巨大地震発生リスクも 想定規模はM8クラス（FNNプライムオンライン） - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "time": "2026-12-11T21:40:34+09:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XV3FVZWtIYmE0YVZwTGNHNGlnYW9LNUlMa3JkU25OazZvcWVCNE1rWjlYME1RbklBNWRDbXIySWNlSlJOTGhwQVZXNUZIbFduOUFvT3lBYnVEQzEyWnE4V3BIUXNwZmItbWV5WG5oNWJQc1YyYlFNc3puNVJndGc?oc=5",
+      "type": "news",
+      "area": "",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
+    },
+    {
+      "title": "令和8年度南海トラフ地震についての県民意識調査 - 静岡県公式ホームページ",
+      "source": "静岡県公式ホームページ",
+      "time": "2026-12-09T17:00:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mSk1jcVJycFNoR2txMHhobnJ5RnlyVzdZNlZTdDBRN25FN0NLdkdVQlh1YTNiOXJNa0FyZklLYjlBZnJRRU1kU0lPcWgyNTUzdG5wbnJDRVFVcjRMUk9KX2tDd3d0d1N1U3VTVFpKUGJBRHBRdlE?oc=5",
+      "type": "news",
+      "area": "南海トラフ",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": 32.8,
+      "lon": 136.2,
+      "zoom": 6,
+      "zoomable": true,
+      "matchedArea": "南海トラフ",
+      "zoomSource": "dictionary"
+    },
+    {
       "title": "「首都圏直下地震」への警戒が必要だ 求められる観測研究の強化 - JAPAN Forward",
       "source": "JAPAN Forward",
       "time": "2026-12-07T22:18:36+09:00",
@@ -31,18 +60,18 @@
       "zoomSource": "none"
     },
     {
-      "title": "【地震情報】最大震度4の地震 マグニチュードは5・0 浦河沖が震源 北海道、青森、岩手、宮城、秋田など揺れる（埼玉新聞） - Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "time": "2026-12-12T05:36:23+09:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XZm5ydFozOG5KcXQwNXFXeE1PSUFvRkJGb0F2UHNjTTFzMWNnb1BtU25Oa0JkWVdsRDJRSllONnRCZjlmT3MxR3BtU29zajBzZTVvemJxNmhjR3dQYUZDVlR4bWw0c2ZxT2ZQYkVlSm1QRjk2NEwyZkVsbXRHeEk?oc=5",
+      "title": "【地震】青森県内で震度4 浦河沖を震源とする最大震度4の地震が発生 津波の心配なし - ABA青森朝日放送",
+      "source": "ABA青森朝日放送",
+      "time": "2026-12-11T22:03:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ISEhzRHRNMlBzbnBvbkMtTXU3UnExaFByR2dUSTR5eDh1R3VzTlpPN1QtdS1uckN4TEhDeHgzY2pvNnVJdHA1c0NBNzBTNEFEWHlJbmN0N0c?oc=5",
       "type": "news",
-      "area": "北海道周辺",
+      "area": "東北地方",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 43.2,
-      "lon": 142.8,
+      "lat": 39.2,
+      "lon": 140.8,
       "zoom": 6,
       "zoomable": true,
-      "matchedArea": "北海道周辺",
+      "matchedArea": "東北地方",
       "zoomSource": "dictionary"
     },
     {
@@ -61,22 +90,7 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "令和8年度南海トラフ地震についての県民意識調査 - 静岡県公式ホームページ",
-      "source": "静岡県公式ホームページ",
-      "time": "2026-12-09T17:00:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mSk1jcVJycFNoR2txMHhobnJ5RnlyVzdZNlZTdDBRN25FN0NLdkdVQlh1YTNiOXJNa0FyZklLYjlBZnJRRU1kU0lPcWgyNTUzdG5wbnJDRVFVcjRMUk9KX2tDd3d0d1N1U3VTVFpKUGJBRHBRdlE?oc=5",
-      "type": "news",
-      "area": "南海トラフ",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 32.8,
-      "lon": 136.2,
-      "zoom": 6,
-      "zoomable": true,
-      "matchedArea": "南海トラフ",
-      "zoomSource": "dictionary"
-    },
-    {
-      "title": "【地震速報】北海道と青森県で震度４ 津波の心配なし - NHKニュース",
+      "title": "【地震情報】北海道と青森県で震度４ 津波の心配なし - NHKニュース",
       "source": "NHKニュース",
       "time": "2026-12-11T22:02:49+09:00",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQWdiS3JCWTluN2dqUWJDVWpKVjVJb0JMNkl0QUlQQUEtLVNRY0hsY2NFSHdjVWVBSHNFQnh4elFmUEhKZHZZMjRmREFwMHowQTVXRlRRTjNrVlp5cEE0?oc=5",
@@ -103,21 +117,6 @@
       "zoom": 6,
       "zoomable": false,
       "zoomSource": "none"
-    },
-    {
-      "title": "能登半島地震からまもなく3年～珠洲市・宮口智美さんにきく - 文化放送",
-      "source": "文化放送",
-      "time": "2026-12-06T12:13:25+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Nc2d3VjI4MlMzNW5fRnk4Wk8za3EwOWloQXJZbnRIdkIwWlprN2Y5ZDZ5Vmd2VXc2SHBPNy13Q3NqUzlKTm1lVk1oRVYxU3RUZ2p0dGtn?oc=5",
-      "type": "news",
-      "area": "能登半島周辺",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 37.35,
-      "lon": 136.9,
-      "zoom": 8,
-      "zoomable": true,
-      "matchedArea": "能登半島周辺",
-      "zoomSource": "dictionary"
     }
   ]
 }
