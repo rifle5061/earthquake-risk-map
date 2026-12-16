@@ -1,11 +1,11 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-16T18:25:06+09:00",
+  "fetched_at": "2026-12-17T04:34:04+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/16 18:15:00",
-    "area": "千葉県東方沖",
-    "magnitude": 2.8,
+    "time": "2026/12/17 01:01:00",
+    "area": "熊本県天草・芦北地方",
+    "magnitude": 2.5,
     "depth": 10,
     "maxScale": 10,
     "intensityLabel": "1",
