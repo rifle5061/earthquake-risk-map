@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T03:53:29+09:00",
+  "updated_at": "2026-12-18T07:39:26+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -75,6 +75,20 @@
       "zoomSource": "none"
     },
     {
+      "title": "中国甘粛省白銀市でM5.8の地震 59人死亡 116人けが - テレ朝NEWS",
+      "source": "テレ朝NEWS",
+      "time": "2026-12-14T12:40:48+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xeE03MDFiWE5YNTRhZTRxNnFvY0FVdk9lbDlsenFJN0tGYjlxTHZJS2pWTU4zWjNsdVB1WUViUkNBdThWd2tBM3NjUnlSOEE3OGt2LVZMWG8yWGduY0pOSmpOU1N1d085UGR0alJycFUzQVJsLWlPc1N3?oc=5",
+      "type": "news",
+      "area": "",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
+    },
+    {
       "title": "静岡県焼津沖 南海トラフ地震で海底地すべりが起きる可能性を指摘 海底地すべりにより沿岸部の沈降や津波発生の恐れ 静岡大学・北村晃寿教授ら（静岡朝日テレビ） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "time": "2026-12-17T18:53:20+09:00",
@@ -102,21 +116,6 @@
       "zoom": 7,
       "zoomable": true,
       "matchedArea": "北陸地方",
-      "zoomSource": "dictionary"
-    },
-    {
-      "title": "「令和９年こうち防災カレンダー」を作成しました！ - 高知県",
-      "source": "高知県",
-      "time": "2026-12-17T20:03:26+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ROTRaQTd0TkZrOW9jaVRjSk1pN2V1ZGZUWWZwTzliWUY5U3I0S3IwaWFmYlp5TVVuYXNQWjBjRFZiOGlqbVU5VHc2TXdfdUdqY2ptMEJzcEdScjQ?oc=5",
-      "type": "news",
-      "area": "太平洋側・南海トラフ想定域",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 33.2,
-      "lon": 134.5,
-      "zoom": 6,
-      "zoomable": true,
-      "matchedArea": "太平洋側・南海トラフ想定域",
       "zoomSource": "dictionary"
     }
   ]
