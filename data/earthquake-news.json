@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:59:45+09:00",
+  "updated_at": "2026-12-19T10:58:21+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -32,6 +32,21 @@
       "zoomSource": "dictionary"
     },
     {
+      "title": "北海道で震度5強、後発地震注意情報発表 1週間は巨大地震に警戒を [北海道] - 朝日新聞",
+      "source": "朝日新聞",
+      "time": "2026-12-18T22:08:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtclFLa0g1R3NhT3RzODUxcHYxQko1WUtHWVF3VzZjUDctUzVrZlhDdFlQQmRXc00zdFJIT2NxSmJCdW1YeGZSa2dSMV9VdUVRVVlVSFhab1lXTkNyZ29ZUnQwY3RURXc?oc=5",
+      "type": "news",
+      "area": "北海道周辺",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": 43.2,
+      "lon": 142.8,
+      "zoom": 6,
+      "zoomable": true,
+      "matchedArea": "北海道周辺",
+      "zoomSource": "dictionary"
+    },
+    {
       "title": "【速報】「北海道・三陸沖後発地震注意情報」発表へ 注意点は?(気象予報士 日直主任 2026年12月19日) - tenki.jp",
       "source": "tenki.jp",
       "time": "2026-12-19T01:14:05+09:00",
@@ -47,6 +62,20 @@
       "zoomSource": "dictionary"
     },
     {
+      "title": "後発地震注意情報を発表 会見中継 - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "time": "2026-12-19T00:42:01+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42QWdHT2RNazNmVzYxenBNVzZSTnB1QkxHTVZJTHNmWUtHQzFIN1diTndxZzN6WmFZVUtqRDk3aUl6RGpaSkFiVjZyek5EZlJV?oc=5",
+      "type": "news",
+      "area": "",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
+    },
+    {
       "title": "北海道で震度5強の地震 後発地震注意情報発表、気象庁・防災庁 - 日本経済新聞",
       "source": "日本経済新聞",
       "time": "2026-12-18T22:04:22+09:00",
@@ -59,21 +88,6 @@
       "zoom": 6,
       "zoomable": true,
       "matchedArea": "北海道周辺",
-      "zoomSource": "dictionary"
-    },
-    {
-      "title": "【速報】「北海道・三陸沖後発地震注意情報」発表基準を満たすか気象庁が精査開始 午後9時55分ごろ北海道東方沖でM7.2の地震（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "time": "2026-12-18T22:21:46+09:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Kd3FnbFk5V3hUMFJuNHRBS2w4cDg0WnpoSXVLMDFSdDc1bHVNajBQRC1uOUhVOEk0NV9pcGEwSktGc0N2VHNiRmpSai1ONTV3WDlBS1d6NWltU25ld2hJLVBIS0xaNnNaQmlhRnJWYzFjNC1SXzFIS3VCWUI2dkE?oc=5",
-      "type": "news",
-      "area": "日本海溝・東北沖",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 38.6,
-      "lon": 143.0,
-      "zoom": 5,
-      "zoomable": true,
-      "matchedArea": "日本海溝・東北沖",
       "zoomSource": "dictionary"
     },
     {
@@ -92,32 +106,18 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "中国北西部でM5.8の地震、少なくとも61人死亡＝国営メディア - BBC",
-      "source": "BBC",
-      "time": "2026-12-14T18:39:59+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CX2wxaWxJZGw1bVRVbnN6RTBUeVFWQ2J3bC1qa0loVFJabGl4cVl6ZTNvLTFNMFIxNkJxMGRvVS1QaFptM05lTWhZVTVJbUtIb3pRS3o4c3NRNFRZbnd5OdIBZkFVX3lxTE1SNlBQQkpMeHBicEM1ejhyM2tMWHJ3WVZqWGh6ZG5NQ0k5b3BhN0Q1c1Q0U3Q4ZEo1QU5IMGpGZlk2S2taMXhETV9nUTFuV01uXzVaQ09CT2tKWm5EQ2ZaNnNXS29aZw?oc=5",
+      "title": "【地震発生時の状況】震度5弱の北海道中標津町役場で天井が落ちる被害 - HTB 北海道テレビ",
+      "source": "HTB 北海道テレビ",
+      "time": "2026-12-19T00:47:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lNXFWQVFENDk3VzEwdzdGanZHdWtQRzJOR2lQa3VOZnBTLVRJZlFxamotRks1TnhDSmtUVk5fQ3pXUGxlQzZXcmtac0F4TUhIbWJrblpoOGYxQQ?oc=5",
       "type": "news",
-      "area": "",
+      "area": "北海道周辺",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": null,
-      "lon": null,
-      "zoom": 6,
-      "zoomable": false,
-      "zoomSource": "none"
-    },
-    {
-      "title": "秋田県で最大震度1の地震 秋田県・大館市、北秋田市、仙北市 - TBS NEWS DIG",
-      "source": "TBS NEWS DIG",
-      "time": "2026-12-14T01:16:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIcTBPSlkya1RTbnMtUnJkUFdaUTRnQWlra2NOY2FxLXJQZHFIQkdZcGlQME9Ra3dCZVlZLXhzVUpmOC1RTm82alZIbHdvdFN2UTBnTnRPMA?oc=5",
-      "type": "news",
-      "area": "東北地方",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 39.2,
-      "lon": 140.8,
+      "lat": 43.2,
+      "lon": 142.8,
       "zoom": 6,
       "zoomable": true,
-      "matchedArea": "東北地方",
+      "matchedArea": "北海道周辺",
       "zoomSource": "dictionary"
     }
   ]
