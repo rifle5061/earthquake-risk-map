@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-19T22:36:20+09:00",
+  "fetched_at": "2026-12-20T02:55:17+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/19 12:43:00",
-    "area": "福井県嶺北",
-    "magnitude": 2.7,
+    "time": "2026/12/20 01:50:00",
+    "area": "群馬県北部",
+    "magnitude": 3.1,
     "depth": 10,
-    "maxScale": 10,
-    "intensityLabel": "1",
+    "maxScale": 20,
+    "intensityLabel": "2",
     "domesticTsunami": "None"
   },
   "check": "このファイルは確認用です。フルデータは data/latest-earthquakes.json を確認してください。"
