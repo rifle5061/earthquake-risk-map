@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:58:21+09:00",
+  "updated_at": "2026-12-19T16:40:32+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -62,20 +62,6 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "後発地震注意情報を発表 会見中継 - Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "time": "2026-12-19T00:42:01+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42QWdHT2RNazNmVzYxenBNVzZSTnB1QkxHTVZJTHNmWUtHQzFIN1diTndxZzN6WmFZVUtqRDk3aUl6RGpaSkFiVjZyek5EZlJV?oc=5",
-      "type": "news",
-      "area": "",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": null,
-      "lon": null,
-      "zoom": 6,
-      "zoomable": false,
-      "zoomSource": "none"
-    },
-    {
       "title": "北海道で震度5強の地震 後発地震注意情報発表、気象庁・防災庁 - 日本経済新聞",
       "source": "日本経済新聞",
       "time": "2026-12-18T22:04:22+09:00",
@@ -106,19 +92,33 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "【地震発生時の状況】震度5弱の北海道中標津町役場で天井が落ちる被害 - HTB 北海道テレビ",
+      "title": "北海道・三陸沖に後発地震注意情報が発表 今後１週間に大規模地震の可能性は「１００回に１回程度」 - HTB 北海道テレビ",
       "source": "HTB 北海道テレビ",
-      "time": "2026-12-19T00:47:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lNXFWQVFENDk3VzEwdzdGanZHdWtQRzJOR2lQa3VOZnBTLVRJZlFxamotRks1TnhDSmtUVk5fQ3pXUGxlQzZXcmtac0F4TUhIbWJrblpoOGYxQQ?oc=5",
+      "time": "2026-12-19T08:34:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQN2drVjFUSTRKaVMwWGJoOUFpR2dERExmcjdLU3lyeE9mY0RlWEhFZ2xidEkwMHZxSFlabmplTU1LNUNOMUI4aUdwSFdKVmtaZ2FoZXVqeWJMdw?oc=5",
       "type": "news",
-      "area": "北海道周辺",
+      "area": "日本海溝・東北沖",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 43.2,
-      "lon": 142.8,
-      "zoom": 6,
+      "lat": 38.6,
+      "lon": 143.0,
+      "zoom": 5,
       "zoomable": true,
-      "matchedArea": "北海道周辺",
+      "matchedArea": "日本海溝・東北沖",
       "zoomSource": "dictionary"
+    },
+    {
+      "title": "「1週間はすぐに逃げられる態勢を」 後発地震注意情報で気象庁・防災庁 - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "time": "2026-12-19T11:18:35+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UeFB3eFl0Wlg4ZE5EcHd6Ri1EVUFkQUtweXFkX3ZNTDJqMGJ1N052T3ZuUFJZdTZqaURvY3B4NURFVHI1ZkFrM3A5bmltMWw4?oc=5",
+      "type": "news",
+      "area": "",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
     }
   ]
 }
