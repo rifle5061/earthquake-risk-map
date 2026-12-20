@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:28:27+09:00",
+  "updated_at": "2026-12-20T14:31:24+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -47,18 +47,19 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "「1週間はすぐに逃げられる態勢を」 後発地震注意情報で気象庁・防災庁（時事通信） - Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "time": "2026-12-19T05:07:43+09:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RUlhUZnZVTWV3SzNPNWFhYzJYNVZmb0t2WEd0OXlPVVVzZEhlS1F3SUN6T19aeEdLWEQyeU1sSlBlM3NpbGNlSUdzYWxVNWF5cVFLOThGMWdfUzJpODJTM3dYbHJJUDE4NnRPdk5zQ0loSERJY1JfM2JYT2RFZ2s?oc=5",
+      "title": "能登半島地震から３年 復興へのエールを送る『能登Ｆｅｓ!』 - NHK",
+      "source": "NHK",
+      "time": "2026-12-13T20:00:42+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NVTlCVGZqQkdhYTJSZkxHOHgwOG1DVU1iSVVLOTFTZGg3UlNSeVIyTlVCR3Y2UXpTWFhRV0lYYS01WUM0SDBnMEd6SHN5NFpIcnJYMkV4eG80TzRBWWxBOE1pVjZZV0E?oc=5",
       "type": "news",
-      "area": "",
+      "area": "能登半島周辺",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": null,
-      "lon": null,
-      "zoom": 6,
-      "zoomable": false,
-      "zoomSource": "none"
+      "lat": 37.35,
+      "lon": 136.9,
+      "zoom": 8,
+      "zoomable": true,
+      "matchedArea": "能登半島周辺",
+      "zoomSource": "dictionary"
     },
     {
       "title": "【速報】「北海道・三陸沖後発地震注意情報」発表へ 注意点は?(気象予報士 日直主任 2026年12月19日) - tenki.jp",
@@ -76,18 +77,18 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "能登半島地震から３年 復興へのエールを送る『能登Ｆｅｓ!』 - NHK",
-      "source": "NHK",
-      "time": "2026-12-13T20:00:42+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NVTlCVGZqQkdhYTJSZkxHOHgwOG1DVU1iSVVLOTFTZGg3UlNSeVIyTlVCR3Y2UXpTWFhRV0lYYS01WUM0SDBnMEd6SHN5NFpIcnJYMkV4eG80TzRBWWxBOE1pVjZZV0E?oc=5",
+      "title": "北海道で最大震度５強 中標津町では揺れで配管に”ずれ” 住宅への浸水被害も - HTB 北海道テレビ",
+      "source": "HTB 北海道テレビ",
+      "time": "2026-12-19T19:12:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qeDdydms4WVZTSWxSWEdFQWJYVV9pVmNPS1hrNkJUR1MwR1kteUtsY2I3S2hydEVOLXd3ZWpPX3F5SEViYjhMSmlyRjhSejkzOFpDYXM3dGF0dw?oc=5",
       "type": "news",
-      "area": "能登半島周辺",
+      "area": "北海道周辺",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 37.35,
-      "lon": 136.9,
-      "zoom": 8,
+      "lat": 43.2,
+      "lon": 142.8,
+      "zoom": 6,
       "zoomable": true,
-      "matchedArea": "能登半島周辺",
+      "matchedArea": "北海道周辺",
       "zoomSource": "dictionary"
     },
     {
@@ -106,19 +107,18 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "北海道で最大震度５強 中標津町では揺れで配管に”ずれ” 住宅への浸水被害も - HTB 北海道テレビ",
-      "source": "HTB 北海道テレビ",
-      "time": "2026-12-19T19:12:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qeDdydms4WVZTSWxSWEdFQWJYVV9pVmNPS1hrNkJUR1MwR1kteUtsY2I3S2hydEVOLXd3ZWpPX3F5SEViYjhMSmlyRjhSejkzOFpDYXM3dGF0dw?oc=5",
+      "title": "「1週間はすぐに逃げられる態勢を」 後発地震注意情報で気象庁・防災庁 - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "time": "2026-12-19T11:18:35+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UeFB3eFl0Wlg4ZE5EcHd6Ri1EVUFkQUtweXFkX3ZNTDJqMGJ1N052T3ZuUFJZdTZqaURvY3B4NURFVHI1ZkFrM3A5bmltMWw4?oc=5",
       "type": "news",
-      "area": "北海道周辺",
+      "area": "",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 43.2,
-      "lon": 142.8,
+      "lat": null,
+      "lon": null,
       "zoom": 6,
-      "zoomable": true,
-      "matchedArea": "北海道周辺",
-      "zoomSource": "dictionary"
+      "zoomable": false,
+      "zoomSource": "none"
     }
   ]
 }
