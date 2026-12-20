@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-20T23:51:39+09:00",
+  "fetched_at": "2026-12-21T04:02:09+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/20 16:19:00",
-    "area": "岐阜県飛騨地方",
-    "magnitude": 2.3,
-    "depth": 10,
+    "time": "2026/12/21 02:51:00",
+    "area": "宮城県北部",
+    "magnitude": 2.9,
+    "depth": 20,
     "maxScale": 10,
     "intensityLabel": "1",
     "domesticTsunami": "None"
