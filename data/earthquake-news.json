@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:58:46+09:00",
+  "updated_at": "2026-12-21T20:40:12+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -17,18 +17,18 @@
       "zoomSource": "none"
     },
     {
-      "title": "令和8年12月18日の地震及び北海道・三陸沖後発地震注意情報における市長メッセージ - 八戸市",
-      "source": "八戸市",
-      "time": "2026-12-21T09:34:23+09:00",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSThhNFdmVjB2eGVfUl8xYmdsUmEzbDlYTjlHdWJ2VVlqcU5LbnNGSWNnMW5Ya1NKaWsyRERPcG5ycEpWbkpiSGhIVVFkdGRiTFRhXzI0QUFxSDBhbEZtMFloZGx6aEh0bTZDUFpvcGF4and1b1VqX1pMT0s2bHdiSUN1OW5Oc25KOFRvS2lmR0c?oc=5",
+      "title": "昭和南海地震から80年――南海トラフの海底下で、いま何が起きているのか？「ゆっくり滑り」の観測と古文書の調査から次の巨大地震に迫る【南海トラフ研究最前線】｜JAMSTEC BASE - Japan Agency for Marine-Earth Science and Technology",
+      "source": "Japan Agency for Marine-Earth Science and Technology",
+      "time": "2026-12-21T18:56:15+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jN05OLU9CTUltOHVsTDlTYVBGNFVvVlVwWi1sWHR0UE1hMkJOXzdSVnd3TkhCZlNxRWFaXzJBUDZmSFB6bnJmeE1ZWElwWnFpNThRYzR4dEcwa2UzWk0tUi00OHlvZw?oc=5",
       "type": "news",
-      "area": "日本海溝・東北沖",
+      "area": "南海トラフ",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 38.6,
-      "lon": 143.0,
-      "zoom": 5,
+      "lat": 32.8,
+      "lon": 136.2,
+      "zoom": 6,
       "zoomable": true,
-      "matchedArea": "日本海溝・東北沖",
+      "matchedArea": "南海トラフ",
       "zoomSource": "dictionary"
     },
     {
@@ -92,18 +92,18 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "北海道・三陸沖に後発地震注意情報が発表 今後１週間に大規模地震の可能性は「１００回に１回程度」 - HTB 北海道テレビ",
-      "source": "HTB 北海道テレビ",
-      "time": "2026-12-19T08:34:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQN2drVjFUSTRKaVMwWGJoOUFpR2dERExmcjdLU3lyeE9mY0RlWEhFZ2xidEkwMHZxSFlabmplTU1LNUNOMUI4aUdwSFdKVmtaZ2FoZXVqeWJMdw?oc=5",
+      "title": "【見逃し配信中】能登半島地震から３年『能登Ｆｅｓ!』ＳＰ版 - NHK",
+      "source": "NHK",
+      "time": "2026-12-21T15:18:14+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NVTlCVGZqQkdhYTJSZkxHOHgwOG1DVU1iSVVLOTFTZGg3UlNSeVIyTlVCR3Y2UXpTWFhRV0lYYS01WUM0SDBnMEd6SHN5NFpIcnJYMkV4eG80TzRBWWxBOE1pVjZZV0E?oc=5",
       "type": "news",
-      "area": "日本海溝・東北沖",
+      "area": "能登半島周辺",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 38.6,
-      "lon": 143.0,
-      "zoom": 5,
+      "lat": 37.35,
+      "lon": 136.9,
+      "zoom": 8,
       "zoomable": true,
-      "matchedArea": "日本海溝・東北沖",
+      "matchedArea": "能登半島周辺",
       "zoomSource": "dictionary"
     },
     {
