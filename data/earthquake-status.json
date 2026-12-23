@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-24T02:44:37+09:00",
+  "fetched_at": "2026-12-24T07:15:52+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/24 00:11:00",
-    "area": "茨城県沖",
-    "magnitude": 3.0,
-    "depth": 50,
+    "time": "2026/12/24 07:10:00",
+    "area": "神奈川県東部",
+    "magnitude": 3.5,
+    "depth": 150,
     "maxScale": 10,
     "intensityLabel": "1",
     "domesticTsunami": "None"
