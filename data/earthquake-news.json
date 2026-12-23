@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:00:25+09:00",
+  "updated_at": "2026-12-24T07:01:16+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -92,10 +92,10 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "北海道・三陸沖後発地震注意情報 宮城県を含む北海道から千葉県にかけての市町村に発表中 すぐに避難できる準備を - khb東日本放送",
-      "source": "khb東日本放送",
-      "time": "2026-12-21T14:45:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aRUxCQWVoaXhKMVd5UmYyN1pmazlIWjFDMnYya2RtV0ROVUdBRGhHdHRPVm1PVWRMb0lKY1Q3MGVqdDJvX3NiRExIMkp3a3M?oc=5",
+      "title": "北海道・三陸沖後発地震注意情報を発表 防災庁「1週間程度は大きな地震や津波にすぐ避難できる準備を」 - HTB 北海道テレビ",
+      "source": "HTB 北海道テレビ",
+      "time": "2026-12-19T01:10:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NamZRNlo4U2lYRVhKVmlKcmRET3dfVHlhMmpSdS1EbDlZaC1JbHRmUHZXSDVfbFV6QUs0MThGWE5CQnNpcWlfUFh2b2xLeEFFWFd2TUFGeEMzUQ?oc=5",
       "type": "news",
       "area": "日本海溝・東北沖",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
@@ -107,10 +107,10 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "北海道・三陸沖後発地震注意情報を発表 防災庁「1週間程度は大きな地震や津波にすぐ避難できる準備を」 - HTB 北海道テレビ",
-      "source": "HTB 北海道テレビ",
-      "time": "2026-12-19T01:10:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NamZRNlo4U2lYRVhKVmlKcmRET3dfVHlhMmpSdS1EbDlZaC1JbHRmUHZXSDVfbFV6QUs0MThGWE5CQnNpcWlfUFh2b2xLeEFFWFd2TUFGeEMzUQ?oc=5",
+      "title": "【速報】「北海道・三陸沖後発地震注意情報」発表へ 注意点は?(気象予報士 日直主任 2026年12月19日) - tenki.jp",
+      "source": "tenki.jp",
+      "time": "2026-12-19T01:14:05+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQWlNxejEwMW5UeU9jYkNoZWhKanFDSENsTWRTenNYOHRNb2ZBVkxJN01xMEVrbnBZUEpIemltaXRWd3QzQWtYVlJaU3B3RjVmTWRtdVpCVUtReGpmMnY4ZzctRS1VZFIzUlE?oc=5",
       "type": "news",
       "area": "日本海溝・東北沖",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
