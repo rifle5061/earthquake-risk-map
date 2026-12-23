@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:42:50+09:00",
+  "updated_at": "2026-12-23T18:34:03+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -47,21 +47,6 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "ほっとニュース北海道 「北海道・三陸沖後発地震注意情報」発表 冬の防災に詳しい専門家は NHK ONE 配信中 12/28まで - NHK",
-      "source": "NHK",
-      "time": "2026-12-21T20:20:37+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BRF9sQTFFOUh4Z2JRek13QlB3UnZHY2ZHZVc0TjhaTlpiWDEtWDVXMFlsWnZ6UjFhdUg2TWlmT2F2VEpnd2UwcEM2bUxHU1dfNEVZTFBwSHJCTFhxTUpPNUplVGtmeE0?oc=5",
-      "type": "news",
-      "area": "日本海溝・東北沖",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 38.6,
-      "lon": 143.0,
-      "zoom": 5,
-      "zoomable": true,
-      "matchedArea": "日本海溝・東北沖",
-      "zoomSource": "dictionary"
-    },
-    {
       "title": "北海道で震度5強、後発地震注意情報発表 1週間は巨大地震に警戒を [北海道] - 朝日新聞",
       "source": "朝日新聞",
       "time": "2026-12-18T22:08:00+09:00",
@@ -74,6 +59,21 @@
       "zoom": 6,
       "zoomable": true,
       "matchedArea": "北海道周辺",
+      "zoomSource": "dictionary"
+    },
+    {
+      "title": "ほっとニュース北海道 「北海道・三陸沖後発地震注意情報」発表 冬の防災に詳しい専門家は NHK ONE 配信中 12/28まで - NHK",
+      "source": "NHK",
+      "time": "2026-12-21T20:20:37+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BRF9sQTFFOUh4Z2JRek13QlB3UnZHY2ZHZVc0TjhaTlpiWDEtWDVXMFlsWnZ6UjFhdUg2TWlmT2F2VEpnd2UwcEM2bUxHU1dfNEVZTFBwSHJCTFhxTUpPNUplVGtmeE0?oc=5",
+      "type": "news",
+      "area": "日本海溝・東北沖",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": 38.6,
+      "lon": 143.0,
+      "zoom": 5,
+      "zoomable": true,
+      "matchedArea": "日本海溝・東北沖",
       "zoomSource": "dictionary"
     },
     {
