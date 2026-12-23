@@ -1,11 +1,11 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-23T19:56:06+09:00",
+  "fetched_at": "2026-12-24T02:44:37+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/22 21:01:00",
-    "area": "茨城県南部",
-    "magnitude": 3.3,
+    "time": "2026/12/24 00:11:00",
+    "area": "茨城県沖",
+    "magnitude": 3.0,
     "depth": 50,
     "maxScale": 10,
     "intensityLabel": "1",
