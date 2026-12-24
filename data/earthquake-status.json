@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-24T18:50:56+09:00",
+  "fetched_at": "2026-12-25T02:01:05+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/24 13:06:00",
-    "area": "千葉県南東沖",
-    "magnitude": 4.9,
-    "depth": 40,
-    "maxScale": 20,
-    "intensityLabel": "2",
+    "time": "2026/12/24 19:45:00",
+    "area": "宮城県沖",
+    "magnitude": 3.5,
+    "depth": 60,
+    "maxScale": 10,
+    "intensityLabel": "1",
     "domesticTsunami": "None"
   },
   "check": "このファイルは確認用です。フルデータは data/latest-earthquakes.json を確認してください。"
