@@ -1,36 +1,7 @@
 {
-  "updated_at": "2026-12-25T11:41:46+09:00",
+  "updated_at": "2026-12-25T18:53:42+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
-    {
-      "title": "「避難所におけるＴＫＢＢの生活環境確保に向けて目指すべきタイムライン目標 Ver.1.0」 - 防災情報",
-      "source": "防災情報",
-      "time": "2026-12-18T14:48:04+09:00",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVaURZZGRXeWxPaUYzOVp0X1R1dkNSZlVlZFBydFd6T29nRXItVmhMeGJpMUVxdFladERNd1lLekxxaXExendVdFVNMzJxRnJwZFlEVHVlVExIamJLbWNoRDVKMHQyWGR2X1RUR2FuZmRJdw?oc=5",
-      "type": "news",
-      "area": "",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": null,
-      "lon": null,
-      "zoom": 6,
-      "zoomable": false,
-      "zoomSource": "none"
-    },
-    {
-      "title": "1946年 昭和南海地震 - NHK",
-      "source": "NHK",
-      "time": "2026-12-21T17:00:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NZmxSaVBRckRrVkNaVUxvQ20zNFBzTW1zNjNFTkg5X053dV9wczFQc2lLcHYwbFVZSUFtMFBGN0Q0OEh4ZklfYTUwX0RuMHhzLVBTWjFjNDdDNF9mNzBvUzU2WFpBc0VDU2RQVA?oc=5",
-      "type": "news",
-      "area": "南海トラフ",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 32.8,
-      "lon": 136.2,
-      "zoom": 6,
-      "zoomable": true,
-      "matchedArea": "南海トラフ",
-      "zoomSource": "dictionary"
-    },
     {
       "title": "北海道・三陸沖後発地震注意情報発表（気象庁） - ウェザーニュース",
       "source": "ウェザーニュース",
@@ -77,19 +48,18 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "気象庁が「北海道・三陸沖後発地震注意情報」を発表（日テレNEWS NNN） - Yahoo!ニュース",
+      "title": "中継 後発地震情報終了で記者会見 - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
-      "time": "2026-12-19T00:15:19+09:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndDJ4V2hxeS1uT2FVNHh0UkVGMVBGRXdGSlozdDIxd1NkOVQ5X0swWlFfaDMtMDRvZGNkZ3pjUS1WSk9sLTI2c3IxX282R0NFbElJaTJ5b0pIS2dhTzA2bU82TU43YzhvS2tkZUVZNEJPdk9WSVZCQTBzZHFzbWc?oc=5",
+      "time": "2026-12-25T16:56:59+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90Q2NSOHpCN1ZYTlRCVTRCNll3UGpzMmdkelB4Ry1EVm9iMGJxeHFQbnFxaTNnZmktZHNnaDlyN0hUWUlVOE9ZYnJpS3BUWEwy?oc=5",
       "type": "news",
-      "area": "日本海溝・東北沖",
+      "area": "",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 38.6,
-      "lon": 143.0,
-      "zoom": 5,
-      "zoomable": true,
-      "matchedArea": "日本海溝・東北沖",
-      "zoomSource": "dictionary"
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
     },
     {
       "title": "北海道・三陸沖後発地震注意情報 宮城県を含む北海道から千葉県にかけての市町村に発表中 すぐに避難できる準備を - khb東日本放送",
@@ -119,6 +89,35 @@
       "zoom": 5,
       "zoomable": true,
       "matchedArea": "日本海溝・東北沖",
+      "zoomSource": "dictionary"
+    },
+    {
+      "title": "「東京東部低地帯における大規模水害時対処要領（広域避難編）」の策定について - 東京防災ホームページ",
+      "source": "東京防災ホームページ",
+      "time": "2026-12-23T14:31:48+09:00",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPamRlQlpxa3NETjFMbFdkUW1YX3IwQW1ybWtrYVNKMVJYY0plSkwxS2hrU05IMzVCYXNLNVdhU2ota29rdkNoMFhuZFluMElYeVhKZXBKRW8zMDN2bUFpbjJzU1dTNGFMN2ZxMTd1MGJUZkt4NHJULS1GTHR0Ul80Znl4MEV2REk?oc=5",
+      "type": "news",
+      "area": "",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
+    },
+    {
+      "title": "「南海トラフ」の地下は「でこぼこ」だった！ ８年がかりの大調査で全長730kmの海底下構造から見えてきた、その３つの領域と巨大地震解明への新たな手がかり【南海トラフ研究最前線】｜JAMSTEC BASE - Japan Agency for Marine-Earth Science and Technology",
+      "source": "Japan Agency for Marine-Earth Science and Technology",
+      "time": "2026-12-23T20:59:02+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95R2Qzd2kxU0pxdTRhdHo1V1FsVGEtU3cyZG9EczJncjJGdWFvaE45OGlhdU12LVhLR3R5QTE0b3NxMnFRT2p4Q19IYUZobzk0RUl1SERPM29laHZtQVdIVjlMM283UQ?oc=5",
+      "type": "news",
+      "area": "南海トラフ",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": 32.8,
+      "lon": 136.2,
+      "zoom": 6,
+      "zoomable": true,
+      "matchedArea": "南海トラフ",
       "zoomSource": "dictionary"
     }
   ]
