@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-25T06:58:36+09:00",
+  "fetched_at": "2026-12-25T11:20:49+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/25 06:25:00",
-    "area": "茨城県南部",
-    "magnitude": 3.5,
-    "depth": 50,
-    "maxScale": 20,
-    "intensityLabel": "2",
+    "time": "2026/12/25 08:00:00",
+    "area": "神奈川県東部",
+    "magnitude": 4.3,
+    "depth": 100,
+    "maxScale": 30,
+    "intensityLabel": "3",
     "domesticTsunami": "None"
   },
   "check": "このファイルは確認用です。フルデータは data/latest-earthquakes.json を確認してください。"
