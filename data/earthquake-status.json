@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-26T06:39:02+09:00",
+  "fetched_at": "2026-12-26T10:46:45+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/25 21:49:00",
-    "area": "熊本県球磨地方",
-    "magnitude": 3.9,
+    "time": "2026/12/26 09:32:00",
+    "area": "山口県中部",
+    "magnitude": 3.1,
     "depth": 10,
-    "maxScale": 30,
-    "intensityLabel": "3",
+    "maxScale": 10,
+    "intensityLabel": "1",
     "domesticTsunami": "None"
   },
   "check": "このファイルは確認用です。フルデータは data/latest-earthquakes.json を確認してください。"
