@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:29:30+09:00",
+  "updated_at": "2026-12-26T17:57:27+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -18,21 +18,6 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "北海道で震度5強 後発地震注意情報、千島海溝沿いの地震では初 - 日本経済新聞",
-      "source": "日本経済新聞",
-      "time": "2026-12-19T11:38:31+09:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9icVl1bV9VaTBXT2Z3WVc4bGRmTXBtS3hHOWVoWFdLOUZPUEZHYVd2U2NyZ29oVEl3NWpiUGRFalFoT2tyQmk0dWtpaUVsdl9iNkQ5eFhNd0VwclROdUQyZW04VXNiSmJLcnlVSw?oc=5",
-      "type": "news",
-      "area": "千島海溝・北海道東方沖",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 43.4,
-      "lon": 146.4,
-      "zoom": 5,
-      "zoomable": true,
-      "matchedArea": "千島海溝・北海道東方沖",
-      "zoomSource": "dictionary"
-    },
-    {
       "title": "中継 後発地震情報終了で記者会見 - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "time": "2026-12-25T16:56:59+09:00",
@@ -45,21 +30,6 @@
       "zoom": 6,
       "zoomable": false,
       "zoomSource": "none"
-    },
-    {
-      "title": "「北海道・三陸沖後発地震注意情報」最新情報まとめ(2026年12月19日) - tenki.jp",
-      "source": "tenki.jp",
-      "time": "2026-12-19T11:37:47+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XWmZDai1JNHFvOFBhcGx2YUhFNWllNWJTNl9xUnAySjRRbVE0MWhjNmVIM3dlcEk4cEM0VEU0c2JYekgwekl5aGZKcEpmNzJOQzRsa1FLLUV5a3ROMGxXZA?oc=5",
-      "type": "news",
-      "area": "日本海溝・東北沖",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 38.6,
-      "lon": 143.0,
-      "zoom": 5,
-      "zoomable": true,
-      "matchedArea": "日本海溝・東北沖",
-      "zoomSource": "dictionary"
     },
     {
       "title": "「南海トラフ」の地下は「でこぼこ」だった！ ８年がかりの大調査で全長730kmの海底下構造から見えてきた、その３つの領域と巨大地震解明への新たな手がかり【南海トラフ研究最前線】｜JAMSTEC BASE - Japan Agency for Marine-Earth Science and Technology",
@@ -118,6 +88,35 @@
       "zoom": 5,
       "zoomable": true,
       "matchedArea": "日本海溝・東北沖",
+      "zoomSource": "dictionary"
+    },
+    {
+      "title": "【地震速報】東京23区、多摩東部で震度3 津波の心配なし - テレ朝NEWS",
+      "source": "テレ朝NEWS",
+      "time": "2026-12-25T08:14:07+09:00",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tWHU1cmFHRWpWVnpnb0N1RG0xYmNFQjU4WENNQ1BNdEJ3VHRaWWdhY1pXTGRRNnc3bkRFanZsS3hFcjM1VjBkYTN1MDJMbW5wd3M1dGlpd013MFlxNGpudTBhX1BPNmk2Umd0VWFDQWpSUQ?oc=5",
+      "type": "news",
+      "area": "",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
+    },
+    {
+      "title": "南海トラフ沿いで100年から150年間隔で繰り返されてきた巨大地震 昭和南海地震から80年 北海道で震度5強 備えを新たに - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "time": "2026-12-21T17:28:13+09:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbFA5TlBWRDhaTjNBSU9zYnYzX0lyd1pDMEk1T3B1Y01uMVVfeUpCMC1nODRXTUM0ekdxb25DdW03WnhmS2M5M01rajVtMlU4eDFlNUZyNW9tWEhYTXhqcHROOURpTTdjOTRBd3p0Q05UaXNhaFJtSDd6eHJEclU?oc=5",
+      "type": "news",
+      "area": "南海トラフ",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": 32.8,
+      "lon": 136.2,
+      "zoom": 6,
+      "zoomable": true,
+      "matchedArea": "南海トラフ",
       "zoomSource": "dictionary"
     }
   ]
