@@ -1,11 +1,11 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-26T10:46:45+09:00",
+  "fetched_at": "2026-12-26T17:10:04+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/26 09:32:00",
-    "area": "山口県中部",
-    "magnitude": 3.1,
+    "time": "2026/12/26 16:44:00",
+    "area": "新潟県下越地方",
+    "magnitude": 2.3,
     "depth": 10,
     "maxScale": 10,
     "intensityLabel": "1",
