@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:02:26+09:00",
+  "updated_at": "2026-12-26T11:29:30+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -33,19 +33,18 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "北海道・三陸沖後発地震注意情報 宮城県を含む北海道から千葉県にかけての市町村に発表中 すぐに避難できる準備を - khb東日本放送",
-      "source": "khb東日本放送",
-      "time": "2026-12-21T14:45:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aRUxCQWVoaXhKMVd5UmYyN1pmazlIWjFDMnYya2RtV0ROVUdBRGhHdHRPVm1PVWRMb0lKY1Q3MGVqdDJvX3NiRExIMkp3a3M?oc=5",
+      "title": "中継 後発地震情報終了で記者会見 - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "time": "2026-12-25T16:56:59+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90Q2NSOHpCN1ZYTlRCVTRCNll3UGpzMmdkelB4Ry1EVm9iMGJxeHFQbnFxaTNnZmktZHNnaDlyN0hUWUlVOE9ZYnJpS3BUWEwy?oc=5",
       "type": "news",
-      "area": "日本海溝・東北沖",
+      "area": "",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 38.6,
-      "lon": 143.0,
-      "zoom": 5,
-      "zoomable": true,
-      "matchedArea": "日本海溝・東北沖",
-      "zoomSource": "dictionary"
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
     },
     {
       "title": "「北海道・三陸沖後発地震注意情報」最新情報まとめ(2026年12月19日) - tenki.jp",
@@ -78,19 +77,18 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "南海トラフ沿いで100年から150年間隔で繰り返されてきた巨大地震 昭和南海地震から80年 北海道で震度5強 備えを新たに - Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "time": "2026-12-21T17:28:13+09:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbFA5TlBWRDhaTjNBSU9zYnYzX0lyd1pDMEk1T3B1Y01uMVVfeUpCMC1nODRXTUM0ekdxb25DdW03WnhmS2M5M01rajVtMlU4eDFlNUZyNW9tWEhYTXhqcHROOURpTTdjOTRBd3p0Q05UaXNhaFJtSDd6eHJEclU?oc=5",
+      "title": "震度7クラスの揺れを約30分の1に減少へ 揺れを感知して\"家を浮かせる\" 新たな地震対策【わたしの防災】 - TBS NEWS DIG",
+      "source": "TBS NEWS DIG",
+      "time": "2026-12-22T21:13:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZUZFdHZsRmltR0Nic1ZYVUpXWnI0TG1PWEpCTDZxZTJFTTBVc2IyeE53dzVMTkhYcDRnUy1KbTd3VVMtY2xLaWp0SkhlVDB4YVVOb0M1cw?oc=5",
       "type": "news",
-      "area": "南海トラフ",
+      "area": "",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 32.8,
-      "lon": 136.2,
+      "lat": null,
+      "lon": null,
       "zoom": 6,
-      "zoomable": true,
-      "matchedArea": "南海トラフ",
-      "zoomSource": "dictionary"
+      "zoomable": false,
+      "zoomSource": "none"
     },
     {
       "title": "４ｍ超の津波で死者・行方不明者１４００人超、昭和南海地震から８０年…南海トラフ地震に備え - 読売新聞",
@@ -108,18 +106,19 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "震度7クラスの揺れを約30分の1に減少へ 揺れを感知して\"家を浮かせる\" 新たな地震対策【わたしの防災】 - TBS NEWS DIG",
-      "source": "TBS NEWS DIG",
-      "time": "2026-12-22T21:13:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZUZFdHZsRmltR0Nic1ZYVUpXWnI0TG1PWEpCTDZxZTJFTTBVc2IyeE53dzVMTkhYcDRnUy1KbTd3VVMtY2xLaWp0SkhlVDB4YVVOb0M1cw?oc=5",
+      "title": "北海道・三陸沖後発地震注意情報 すぐに避難できる備えを - NHKニュース",
+      "source": "NHKニュース",
+      "time": "2026-12-24T05:40:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55dmNhTnJfWTVuaWQzWVVBYzdpeUdLcFhJVUlZSUZsNXNMVUNJUlNYMklnZmFJZGhZa0w4N1BJWUF2cDU1c01uV19lcFVyX0hzNi1EdkJjY2oxenBWZ3JF?oc=5",
       "type": "news",
-      "area": "",
+      "area": "日本海溝・東北沖",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": null,
-      "lon": null,
-      "zoom": 6,
-      "zoomable": false,
-      "zoomSource": "none"
+      "lat": 38.6,
+      "lon": 143.0,
+      "zoom": 5,
+      "zoomable": true,
+      "matchedArea": "日本海溝・東北沖",
+      "zoomSource": "dictionary"
     }
   ]
 }
