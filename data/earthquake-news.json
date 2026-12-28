@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:42:57+09:00",
+  "updated_at": "2026-12-29T04:45:09+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -76,18 +76,18 @@
       "zoomSource": "none"
     },
     {
-      "title": "横揺れ２分「死ぬかと」 津波「早く逃げろ」 【あの日から３年 能登半島地震を振り返る①】（北國新聞社） - Yahoo!ニュース",
+      "title": "【地震情報】関東で地震 茨城、栃木、埼玉、千葉、群馬など揺れる 最大震度3 マグニチュードは3・8 震源は茨城県沖（埼玉新聞） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
-      "time": "2026-12-27T05:00:35+09:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3RldJODFSd2oyVGVXZU5VbFZ5bXR5OG9FVE9HbnZwck53THdsb1Y0RXhrNllMdTI3ZDJUd3EwaURmNnBLS0s5QXpNS3R3R2lmdUJGYnNZQmktWGlzd3RMZzZXT2JHdlNobll0SzVkejF5bHhJWWpzcGM1b2RsSXM?oc=5",
+      "time": "2026-12-28T05:04:58+09:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5USHZoVElCSFRPWUFYdXVxVXBwRkI4Tjl6UnV5TUJiT1pxTnB3N2VQZHBxZzhWWmhJTVpJZUhEVHk2akRZVzFRdzBnRUo0MHJxRkRqM2JwMnR3emZGd3E3ZWZEU1RPTEUzSHBMZFBZTm55SzAtNkUyR0RFZGl0MlE?oc=5",
       "type": "news",
-      "area": "能登半島周辺",
+      "area": "東北〜関東沖",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 37.35,
-      "lon": 136.9,
-      "zoom": 8,
+      "lat": 37.8,
+      "lon": 142.0,
+      "zoom": 6,
       "zoomable": true,
-      "matchedArea": "能登半島周辺",
+      "matchedArea": "東北〜関東沖",
       "zoomSource": "dictionary"
     },
     {
