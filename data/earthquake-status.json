@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-29T02:49:51+09:00",
+  "fetched_at": "2026-12-29T10:29:09+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/28 17:36:00",
-    "area": "和歌山県北部",
-    "magnitude": 1.8,
-    "depth": 0,
+    "time": "2026/12/29 06:03:00",
+    "area": "長野県南部",
+    "magnitude": 2.9,
+    "depth": 10,
     "maxScale": 10,
     "intensityLabel": "1",
     "domesticTsunami": "None"
