@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-30T08:50:59+09:00",
+  "updated_at": "2026-12-30T13:57:53+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
-    {
-      "title": "＜ 2026年7月熊本地震 ＞ 災害救助法「被災した住宅の応急修理」制度の案内 - 熊本市公式サイト",
-      "source": "熊本市公式サイト",
-      "time": "2026-12-25T00:00:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaZU92bWxkcHBwN0JMUXFQUTN5Y0dGNWtOQTdCVVN1aU9aT1JfLTR3WEloalFLbUhVTHJjU01MZ29udHhpTWxRNk84ZHp0OTFrQm1GMA?oc=5",
-      "type": "news",
-      "area": "九州内陸・周辺",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 32.3,
-      "lon": 130.9,
-      "zoom": 7,
-      "zoomable": true,
-      "matchedArea": "九州内陸・周辺",
-      "zoomSource": "dictionary"
-    },
     {
       "title": "週刊地震情報・年末拡大版 令和8年熊本地震 2度の北海道・三陸沖後発地震注意情報 - ウェザーニュース",
       "source": "ウェザーニュース",
@@ -62,33 +47,48 @@
       "zoomSource": "none"
     },
     {
-      "title": "【地震情報】関東で地震 茨城、栃木、埼玉、千葉、群馬など揺れる 最大震度3 マグニチュードは3・8 震源は茨城県沖（埼玉新聞） - Yahoo!ニュース",
+      "title": "青森県で最大震度4のやや強い地震 青森県・青森市、藤崎町（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
-      "time": "2026-12-28T05:04:58+09:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5USHZoVElCSFRPWUFYdXVxVXBwRkI4Tjl6UnV5TUJiT1pxTnB3N2VQZHBxZzhWWmhJTVpJZUhEVHk2akRZVzFRdzBnRUo0MHJxRkRqM2JwMnR3emZGd3E3ZWZEU1RPTEUzSHBMZFBZTm55SzAtNkUyR0RFZGl0MlE?oc=5",
+      "time": "2026-12-30T11:17:14+09:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16bzZjOHpKRW1vUUtqRkhaWkxxSWl4SEdPa0hBU3UtOEl0dkRzU3FTM3NocXprTjd6T2hULVRpblQzY3RHQmtuQ0VYZlNrOTZrV1RHZk13LURlcDF1WU9hTXdEbWRWZlZVOHNqVGloWXhhekU2OExpbTcxMi14Smc?oc=5",
       "type": "news",
-      "area": "東北〜関東沖",
+      "area": "東北地方",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 37.8,
-      "lon": 142.0,
+      "lat": 39.2,
+      "lon": 140.8,
       "zoom": 6,
       "zoomable": true,
-      "matchedArea": "東北〜関東沖",
+      "matchedArea": "東北地方",
       "zoomSource": "dictionary"
     },
     {
-      "title": "東京都で最大震度3の地震 東京都・東京千代田区、町田市 - TBS NEWS DIG",
+      "title": "青森県で最大震度4のやや強い地震 青森県・青森市、藤崎町 - TBS NEWS DIG",
       "source": "TBS NEWS DIG",
-      "time": "2026-12-25T08:08:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SaXBRaDBncHlyZzNyWjhGSHVGY2lIQWwxME9PdTliS2Vzdy12MG9OS1RXYzFYZld1dmdxZHg4RzVTNFA5TW1qUS15dnBaNExKTXlQakJGZw?oc=5",
+      "time": "2026-12-30T11:17:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iblEzQmRtLTVnSk9TZ1h3T09lZWtnODlxQlNyRUc3YkZGN3pMOS1LTmJrT2Nia2tSUlUyU0I1b3ZCMjFiSVdfalBtOGpxNXdYb3ZYUlBKVQ?oc=5",
       "type": "news",
-      "area": "首都圏周辺",
+      "area": "東北地方",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 35.55,
-      "lon": 139.8,
+      "lat": 39.2,
+      "lon": 140.8,
+      "zoom": 6,
+      "zoomable": true,
+      "matchedArea": "東北地方",
+      "zoomSource": "dictionary"
+    },
+    {
+      "title": "特集 能登半島地震３年 ～復興の現状は “次”への備えは～ - NHK",
+      "source": "NHK",
+      "time": "2026-12-28T12:01:01+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sYlFWcUV5MXA2SUdJQUJoZ0lkd01hai1sOWNyY0FvamZxbGF4WVpDME5PZU5pdG9ManJBVXI0NGQtQkY0ZlVZLW9yOGpqREEzTjNpd0wwcWQ0WGVzT1lwMjFtZUc?oc=5",
+      "type": "news",
+      "area": "能登半島周辺",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": 37.35,
+      "lon": 136.9,
       "zoom": 8,
       "zoomable": true,
-      "matchedArea": "首都圏周辺",
+      "matchedArea": "能登半島周辺",
       "zoomSource": "dictionary"
     },
     {
@@ -107,19 +107,18 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "特集 能登半島地震３年 ～復興の現状は “次”への備えは～ - NHK",
-      "source": "NHK",
-      "time": "2026-12-28T12:01:01+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sYlFWcUV5MXA2SUdJQUJoZ0lkd01hai1sOWNyY0FvamZxbGF4WVpDME5PZU5pdG9ManJBVXI0NGQtQkY0ZlVZLW9yOGpqREEzTjNpd0wwcWQ0WGVzT1lwMjFtZUc?oc=5",
+      "title": "（社説）能登地震３年 被災者支援 広げるには - 朝日新聞",
+      "source": "朝日新聞",
+      "time": "2026-12-30T05:00:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnRXhDUUwwanM0bTVfcENrcFNNWDMzdy1sOWJtcms0bmVkakxkbmE5dXFOeGN6QWozMWptNmxJOEV6WHltYmZlSDNqMDNqVHN1dlFzYWEyYUQ5OGpU?oc=5",
       "type": "news",
-      "area": "能登半島周辺",
+      "area": "",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 37.35,
-      "lon": 136.9,
-      "zoom": 8,
-      "zoomable": true,
-      "matchedArea": "能登半島周辺",
-      "zoomSource": "dictionary"
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
     }
   ]
 }
