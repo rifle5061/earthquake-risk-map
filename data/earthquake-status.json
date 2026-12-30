@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-30T12:01:07+09:00",
+  "fetched_at": "2026-12-30T19:43:10+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/30 11:14:00",
-    "area": "青森県津軽北部",
-    "magnitude": 4.9,
-    "depth": 10,
-    "maxScale": 40,
-    "intensityLabel": "4",
+    "time": "2026/12/30 16:32:00",
+    "area": "宮城県北部",
+    "magnitude": 4.0,
+    "depth": 110,
+    "maxScale": 10,
+    "intensityLabel": "1",
     "domesticTsunami": "None"
   },
   "check": "このファイルは確認用です。フルデータは data/latest-earthquakes.json を確認してください。"
