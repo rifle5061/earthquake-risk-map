@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-31T17:18:56+09:00",
+  "updated_at": "2027-01-01T01:37:47+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
-    {
-      "title": "＜ 2026年7月熊本地震 ＞ 災害救助法「被災した住宅の応急修理」制度の案内 - 熊本市公式サイト",
-      "source": "熊本市公式サイト",
-      "time": "2026-12-25T00:00:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaZU92bWxkcHBwN0JMUXFQUTN5Y0dGNWtOQTdCVVN1aU9aT1JfLTR3WEloalFLbUhVTHJjU01MZ29udHhpTWxRNk84ZHp0OTFrQm1GMA?oc=5",
-      "type": "news",
-      "area": "九州内陸・周辺",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 32.3,
-      "lon": 130.9,
-      "zoom": 7,
-      "zoomable": true,
-      "matchedArea": "九州内陸・周辺",
-      "zoomSource": "dictionary"
-    },
     {
       "title": "南海トラフ巨大地震津波浸水想定図（令和8年度実施） - 兵庫県",
       "source": "兵庫県",
@@ -77,40 +62,25 @@
       "zoomSource": "none"
     },
     {
-      "title": "【速報】関東で地震相次ぐ 東京、埼玉、神奈川、千葉、茨城、栃木、群馬など広く揺れる 最大震度3 神奈川県東部が震源 - Yahoo!ニュース",
+      "title": "青森県で最大震度4のやや強い地震 青森県・青森市、藤崎町（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
-      "time": "2026-12-25T08:25:13+09:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52Ukl1OXdrQThsMDJva2pTLUZEb3ppOFBqYkxUdVhkelJfeHVBREZtSVFfX2hyY3BCRjVCMjBHcUo3bWRvT0hjaXYzMHFtUW5BSUpuWjMzZlpCX296WDdYOTc0dllSX0YyWE1KVE1OSjRVWmJNVzNId3REMGdKZlU?oc=5",
+      "time": "2026-12-30T11:17:14+09:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16bzZjOHpKRW1vUUtqRkhaWkxxSWl4SEdPa0hBU3UtOEl0dkRzU3FTM3NocXprTjd6T2hULVRpblQzY3RHQmtuQ0VYZlNrOTZrV1RHZk13LURlcDF1WU9hTXdEbWRWZlZVOHNqVGloWXhhekU2OExpbTcxMi14Smc?oc=5",
       "type": "news",
-      "area": "首都圏周辺",
+      "area": "東北地方",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 35.55,
-      "lon": 139.8,
-      "zoom": 8,
-      "zoomable": true,
-      "matchedArea": "首都圏周辺",
-      "zoomSource": "dictionary"
-    },
-    {
-      "title": "【情報まとめ】北海道での震度5強を受けた「特別な注意」期間終了 気象庁などは「日頃の備え」継続呼びかけ - テレ朝NEWS",
-      "source": "テレ朝NEWS",
-      "time": "2026-12-26T07:30:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxbmZOUUdXTk9DcUtMMUZGam9kNEJielVLTmVGNUxyckhZQU1iRlV5eHpMeFlkVlIwMGtnWXM0UTEtTGhjQkZZVEwycmJCUzA1Z0VLdi14dTZkY3lWenFiamVqTlhlNDVvQTBRLWhhUTRXZw?oc=5",
-      "type": "news",
-      "area": "北海道周辺",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 43.2,
-      "lon": 142.8,
+      "lat": 39.2,
+      "lon": 140.8,
       "zoom": 6,
       "zoomable": true,
-      "matchedArea": "北海道周辺",
+      "matchedArea": "東北地方",
       "zoomSource": "dictionary"
     },
     {
-      "title": "特集 能登半島地震３年 ～復興の現状は “次”への備えは～ - NHK",
-      "source": "NHK",
-      "time": "2026-12-28T12:01:01+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sYlFWcUV5MXA2SUdJQUJoZ0lkd01hai1sOWNyY0FvamZxbGF4WVpDME5PZU5pdG9ManJBVXI0NGQtQkY0ZlVZLW9yOGpqREEzTjNpd0wwcWQ0WGVzT1lwMjFtZUc?oc=5",
+      "title": "能登半島地震から3年 「PayPay」での寄付を通じて被災地への支援が可能です - PayPay",
+      "source": "PayPay",
+      "time": "2026-12-25T10:35:22+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MV1QzSklGTEdlZ3lGR3F6aW1XbF84MzE0NFRpSTRsbEdxVEVCaWJVZW1BSVQxbExEN3Y3M3h5aVlWQXJvMVRhaGNfMjNISG9pcm5xdW43eE4?oc=5",
       "type": "news",
       "area": "能登半島周辺",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
@@ -120,6 +90,35 @@
       "zoomable": true,
       "matchedArea": "能登半島周辺",
       "zoomSource": "dictionary"
+    },
+    {
+      "title": "能登半島地震きょう３年/変わりゆく被災地 変わらぬ苦難/石川・輪島 | しんぶん赤旗 - 日本共産党",
+      "source": "日本共産党",
+      "time": "2026-12-31T21:57:51+09:00",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9abTFJVTQ1bnBITjEwa2dvLUtaUTJwbTBrVTVOOTQwRE1tUGZkT1NtTlZKeTJraWlYZDlrNGxBaHlYZmkwOXZwSjdpZDBSRVU5OWtCWEQtc05XdmpoYi02UWZ3T0EzV2t2ckZ6RXJiLUthLWlC?oc=5",
+      "type": "news",
+      "area": "能登半島周辺",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": 37.35,
+      "lon": 136.9,
+      "zoom": 8,
+      "zoomable": true,
+      "matchedArea": "能登半島周辺",
+      "zoomSource": "dictionary"
+    },
+    {
+      "title": "（社説）能登地震３年 被災者支援 広げるには - 朝日新聞",
+      "source": "朝日新聞",
+      "time": "2026-12-30T05:00:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnRXhDUUwwanM0bTVfcENrcFNNWDMzdy1sOWJtcms0bmVkakxkbmE5dXFOeGN6QWozMWptNmxJOEV6WHltYmZlSDNqMDNqVHN1dlFzYWEyYUQ5OGpU?oc=5",
+      "type": "news",
+      "area": "",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
     }
   ]
 }
