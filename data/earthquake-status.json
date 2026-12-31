@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-31T20:55:55+09:00",
+  "fetched_at": "2027-01-01T04:33:49+09:00",
   "count": 100,
   "latest": {
-    "time": "2026/12/31 08:59:00",
-    "area": "熊本県天草・芦北地方",
-    "magnitude": 2.2,
+    "time": "2027/01/01 03:10:00",
+    "area": "熊本県熊本地方",
+    "magnitude": 2.5,
     "depth": 0,
-    "maxScale": 10,
-    "intensityLabel": "1",
+    "maxScale": 20,
+    "intensityLabel": "2",
     "domesticTsunami": "None"
   },
   "check": "このファイルは確認用です。フルデータは data/latest-earthquakes.json を確認してください。"
