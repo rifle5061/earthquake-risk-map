@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:37:47+09:00",
+  "updated_at": "2027-01-01T07:28:06+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -48,24 +48,25 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "後発地震注意情報 期間終了前に防災庁と気象庁が会見 【詳細】 - NHKニュース",
-      "source": "NHKニュース",
-      "time": "2026-12-25T05:01:57+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hdWJGenBSSFdraXdOSmhGZHlCTVUwbVJCSXF6ek8tYnNPSzR6UVQ1TWVfUmsxMi1SZFhUZVBrVjFXTEpkdmRaN1dfNUdneW94b1FhcGtwdXFIXy1PU0lJ?oc=5",
-      "type": "news",
-      "area": "",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": null,
-      "lon": null,
-      "zoom": 6,
-      "zoomable": false,
-      "zoomSource": "none"
-    },
-    {
       "title": "青森県で最大震度4のやや強い地震 青森県・青森市、藤崎町（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "time": "2026-12-30T11:17:14+09:00",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16bzZjOHpKRW1vUUtqRkhaWkxxSWl4SEdPa0hBU3UtOEl0dkRzU3FTM3NocXprTjd6T2hULVRpblQzY3RHQmtuQ0VYZlNrOTZrV1RHZk13LURlcDF1WU9hTXdEbWRWZlZVOHNqVGloWXhhekU2OExpbTcxMi14Smc?oc=5",
+      "type": "news",
+      "area": "東北地方",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": 39.2,
+      "lon": 140.8,
+      "zoom": 6,
+      "zoomable": true,
+      "matchedArea": "東北地方",
+      "zoomSource": "dictionary"
+    },
+    {
+      "title": "【地震情報】青森県で震度4 津波の心配なし - NHKニュース",
+      "source": "NHKニュース",
+      "time": "2026-12-30T11:20:04+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14bzY5Z0lKc1dxem9LM1VKMnVJV1ZpWnhsV0NITV9JbG5aQzRlR2dwZEk5aXNNcUx0cnRwWXlkOTRvRF9MMG5ZLWZYbGVhbldLbDNlVkpvb3hlQ3lzZ0Jz?oc=5",
       "type": "news",
       "area": "東北地方",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
