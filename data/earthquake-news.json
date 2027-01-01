@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:28:06+09:00",
+  "updated_at": "2027-01-01T12:04:07+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -78,21 +78,6 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "能登半島地震から3年 「PayPay」での寄付を通じて被災地への支援が可能です - PayPay",
-      "source": "PayPay",
-      "time": "2026-12-25T10:35:22+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MV1QzSklGTEdlZ3lGR3F6aW1XbF84MzE0NFRpSTRsbEdxVEVCaWJVZW1BSVQxbExEN3Y3M3h5aVlWQXJvMVRhaGNfMjNISG9pcm5xdW43eE4?oc=5",
-      "type": "news",
-      "area": "能登半島周辺",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 37.35,
-      "lon": 136.9,
-      "zoom": 8,
-      "zoomable": true,
-      "matchedArea": "能登半島周辺",
-      "zoomSource": "dictionary"
-    },
-    {
       "title": "能登半島地震きょう３年/変わりゆく被災地 変わらぬ苦難/石川・輪島 | しんぶん赤旗 - 日本共産党",
       "source": "日本共産党",
       "time": "2026-12-31T21:57:51+09:00",
@@ -120,6 +105,21 @@
       "zoom": 6,
       "zoomable": false,
       "zoomSource": "none"
+    },
+    {
+      "title": "【地震情報】北海道 根室で震度3 津波の心配なし - NHKニュース",
+      "source": "NHKニュース",
+      "time": "2026-12-30T15:41:34+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRNVZqSUlOaVB3T0hYSjB3TmRfN2xFQk5mY0pqSEw2dXNnSzRTTmRLUzhaMHBDVFYzcnh2WVZyeHVDWjZ1RTg5ZVY3ZWw5WHNDVXZ6azdVeXIyZ25ra3Aw?oc=5",
+      "type": "news",
+      "area": "北海道周辺",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": 43.2,
+      "lon": 142.8,
+      "zoom": 6,
+      "zoomable": true,
+      "matchedArea": "北海道周辺",
+      "zoomSource": "dictionary"
     }
   ]
 }
