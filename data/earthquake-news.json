@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:29:46+09:00",
+  "updated_at": "2027-01-02T23:45:39+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -107,18 +107,19 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "仮設に1万3千人、復興住宅は完成5％で入居長期化へ 能登地震3年 - Yahoo!ニュース",
+      "title": "「復興へ一歩ずつ」 能登半島地震３年 輪島で追悼式 268人出席（北國新聞社） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
-      "time": "2027-01-01T07:54:43+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tM05JWkhIMnpqQnVLalV6YVBUSVpNck42RFRTZ0dHQnBYLXJNN241UDlLWXBqZEt4Y1NoZHo3V0s1ck50MUhKbS15NHZwblIy?oc=5",
+      "time": "2027-01-01T16:33:16+09:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CdVMzcFFyb0tqTjA0SkxVYUJnWjNJQWJiVDZhSFdQRWZjU1Vmb2xVbk9FajBidGFsaFExTlN3LVZMLS1fZE9OdmdxVmJDWjIwaDgwMmh1M0xQTTE2dHVyamRxZWFsRV9KTC1DZkVkdmg3Y2hYcDlGRnRwbGNVZ0E?oc=5",
       "type": "news",
-      "area": "",
+      "area": "能登半島周辺",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": null,
-      "lon": null,
-      "zoom": 6,
-      "zoomable": false,
-      "zoomSource": "none"
+      "lat": 37.35,
+      "lon": 136.9,
+      "zoom": 8,
+      "zoomable": true,
+      "matchedArea": "能登半島周辺",
+      "zoomSource": "dictionary"
     }
   ]
 }
