@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:27:07+09:00",
+  "updated_at": "2027-01-02T09:52:57+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -107,18 +107,19 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "（社説）能登地震３年 被災者支援 広げるには - 朝日新聞",
+      "title": "地震から3カ月余り、妻は突然逝った 命の危機が長引いた能登で何が [能登半島地震] - 朝日新聞",
       "source": "朝日新聞",
-      "time": "2026-12-30T05:00:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnRXhDUUwwanM0bTVfcENrcFNNWDMzdy1sOWJtcms0bmVkakxkbmE5dXFOeGN6QWozMWptNmxJOEV6WHltYmZlSDNqMDNqVHN1dlFzYWEyYUQ5OGpU?oc=5",
+      "time": "2026-12-28T07:00:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIS2hic3hXYS1LNU4wOHA5TExHYnFlU29YeWZWU1NjbWg1WHUycUpkYnFGQllYT25lQW9Vc0dGeFhscEpfUW9ObHZDWUxwSlpsVzRmT0Jzc1VMRDA2MmZtZWtCdVlqMkU?oc=5",
       "type": "news",
-      "area": "",
+      "area": "能登半島周辺",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": null,
-      "lon": null,
-      "zoom": 6,
-      "zoomable": false,
-      "zoomSource": "none"
+      "lat": 37.35,
+      "lon": 136.9,
+      "zoom": 8,
+      "zoomable": true,
+      "matchedArea": "能登半島周辺",
+      "zoomSource": "dictionary"
     }
   ]
 }
