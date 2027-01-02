@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:52:57+09:00",
+  "updated_at": "2027-01-02T16:29:46+09:00",
   "note": "位置情報つきの項目はクリックで地図ズーム可能。一般ニュースは地域名辞書で推定エリアにズームします。",
   "news": [
     {
@@ -48,10 +48,10 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "仮設に1万3千人、復興住宅は完成5％で入居長期化へ 能登地震3年 - Yahoo!ニュース",
+      "title": "中継・能登地震3年 犠牲者追悼式 - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
-      "time": "2027-01-01T07:54:43+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tM05JWkhIMnpqQnVLalV6YVBUSVpNck42RFRTZ0dHQnBYLXJNN241UDlLWXBqZEt4Y1NoZHo3V0s1ck50MUhKbS15NHZwblIy?oc=5",
+      "time": "2027-01-01T15:25:35+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4YUxET0JFZ2hQWEpxUklYQlFhWlA3Mjd6clppbmhZeGsxbXBsYVBLVXR2RkQ3WUp0ZjJkclY2UFRtSHpsWFdSb0o1R1ZjTVNy?oc=5",
       "type": "news",
       "area": "",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
@@ -77,21 +77,6 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "令和6年能登半島地震関連情報 - 飯能市",
-      "source": "飯能市",
-      "time": "2027-01-01T06:39:36+09:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1dJazFrWThib2lseGFEcXNPSEJKcTcyWTU2SDdaWEk2Z0F0Ylo2d1JnUjdLUHg1MnRBeExsdGEwektYdXdsc2w5X0ozZ0RUbFlkYU9jaHIxU0FHcTRDejNXN2VMRGczQUJ1Tmxod1BYWnQ5MUQxT044V012VGJ5VG1CNHNqbXY4NjMtNllKanVDSnR4dnoyVTNtN2lhZUU?oc=5",
-      "type": "news",
-      "area": "能登半島周辺",
-      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
-      "lat": 37.35,
-      "lon": 136.9,
-      "zoom": 8,
-      "zoomable": true,
-      "matchedArea": "能登半島周辺",
-      "zoomSource": "dictionary"
-    },
-    {
       "title": "高市総理 能登半島地震の追悼式を欠席「宮中行事後に移動しても間に合わない」 - テレ朝NEWS",
       "source": "テレ朝NEWS",
       "time": "2027-01-01T08:22:45+09:00",
@@ -107,10 +92,10 @@
       "zoomSource": "dictionary"
     },
     {
-      "title": "地震から3カ月余り、妻は突然逝った 命の危機が長引いた能登で何が [能登半島地震] - 朝日新聞",
-      "source": "朝日新聞",
-      "time": "2026-12-28T07:00:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIS2hic3hXYS1LNU4wOHA5TExHYnFlU29YeWZWU1NjbWg1WHUycUpkYnFGQllYT25lQW9Vc0dGeFhscEpfUW9ObHZDWUxwSlpsVzRmT0Jzc1VMRDA2MmZtZWtCdVlqMkU?oc=5",
+      "title": "能登半島地震きょう３年/変わりゆく被災地 変わらぬ苦難/石川・輪島 | しんぶん赤旗 - 日本共産党",
+      "source": "日本共産党",
+      "time": "2026-12-31T21:57:51+09:00",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9abTFJVTQ1bnBITjEwa2dvLUtaUTJwbTBrVTVOOTQwRE1tUGZkT1NtTlZKeTJraWlYZDlrNGxBaHlYZmkwOXZwSjdpZDBSRVU5OWtCWEQtc05XdmpoYi02UWZ3T0EzV2t2ckZ6RXJiLUthLWlC?oc=5",
       "type": "news",
       "area": "能登半島周辺",
       "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
@@ -120,6 +105,20 @@
       "zoomable": true,
       "matchedArea": "能登半島周辺",
       "zoomSource": "dictionary"
+    },
+    {
+      "title": "仮設に1万3千人、復興住宅は完成5％で入居長期化へ 能登地震3年 - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "time": "2027-01-01T07:54:43+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tM05JWkhIMnpqQnVLalV6YVBUSVpNck42RFRTZ0dHQnBYLXJNN241UDlLWXBqZEt4Y1NoZHo3V0s1ck50MUhKbS15NHZwblIy?oc=5",
+      "type": "news",
+      "area": "",
+      "summary": "一般ニュースです。地域名辞書に該当する場合は推定エリアへズームできます。",
+      "lat": null,
+      "lon": null,
+      "zoom": 6,
+      "zoomable": false,
+      "zoomSource": "none"
     }
   ]
 }
